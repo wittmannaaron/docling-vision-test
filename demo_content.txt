@@ -1,0 +1,32 @@
+
+SmolDocling Test Dokument
+========================
+
+Dies ist ein Testdokument für SmolDocling PDF Analyzer.
+
+Funktionen:
+- PDF zu Markdown Konvertierung
+- OCR für gescannte Dokumente  
+- Tabellenerkennung
+- Code-Block Erkennung
+- Formel-Erkennung
+
+Tabelle:
+-------
+| Feature | Status |
+|---------|--------|
+| OCR | ✅ Aktiv |
+| Layout | ✅ Aktiv |
+| Tabellen | ✅ Aktiv |
+
+Code Beispiel:
+```python
+def hello_world():
+    print("Hello SmolDocling!")
+```
+
+Mathematische Formel:
+E = mc²
+
+Das war's für das Test-Dokument!
+        
